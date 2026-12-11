@@ -1,3 +1,9 @@
 # veracode.yml (repo level)
 veracode_static_scan:
-  policy: "testPolicy"
+  break_build_policy_findings: true
+
+veracode_sca_scan:
+  break_build_policy_findings: true
+
+veracode_iac_secrets_scan:
+  break_build_policy_findings: true
